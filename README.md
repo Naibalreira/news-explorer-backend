@@ -2,9 +2,7 @@
 
 Back-end do projeto final da TripleTen. A API guarda os usuários e os artigos que cada pessoa salva no [News Explorer](https://naibalreira.github.io/news-explorer-frontend/).
 
-**Endereço público da API:** https://news-explorer-api-nai.onrender.com
-
-> O plano gratuito do Render "adormece" a API depois de um tempo sem uso. A primeira chamada pode levar cerca de 1 minuto; as seguintes são rápidas.
+**API disponível para rodar localmente:** veja [Como rodar no computador](#como-rodar-no-computador).
 
 ## Tecnologias
 
@@ -53,7 +51,7 @@ MONGO_URL=<endereço do MongoDB Atlas>
 
 ## Publicação
 
-A API roda no plano gratuito do [Render](https://render.com) (arquivo `render.yaml`), com HTTPS automático, e o banco de dados fica no plano gratuito do MongoDB Atlas.
+O projeto está preparado para publicação no Render (arquivo `render.yaml`), com o banco de dados no MongoDB Atlas.
 
 ## Autora
 
