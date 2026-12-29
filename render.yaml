@@ -1,0 +1,16 @@
+services:
+  # API do News Explorer em Node.js/Express (plano gratuito do Render)
+  - type: web
+    name: news-explorer-api-nai
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGO_URL
+        sync: false
